@@ -161,7 +161,7 @@
                 }, remainingTime);
             }
 
-            fetch('/.netlify/functions/sendchap', {
+            fetch('/api/sendchap', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json'
